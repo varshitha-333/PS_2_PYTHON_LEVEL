@@ -1,0 +1,20 @@
+# Prevent leaking challenge resources
+resources/*_100_percent.md
+resources/crash_log_*.md
+resources/bug_report_*.md
+resources/database_schema_api_contract_100_percent.md
+resources/performance_benchmark_targets_100_percent.md
+resources/fixed_files/internal_*.js
+resources/
+resources_ps2_python_level/*_100_percent.md
+resources_ps2_python_level/crash_log_*.md
+resources_ps2_python_level/bug_report_*.md
+resources_ps2_python_level/database_schema_api_contract_100_percent.md
+resources_ps2_python_level/performance_benchmark_targets_100_percent.md
+resources_ps2_python_level/fixed_files/internal_*.js
+resources_ps2_python_level/
+# Backend runtime artifacts
+backend/artifacts/*.pkl
+backend/artifacts/*.json
+backend/artifacts/runs/
+backend/uploads/*.csv
